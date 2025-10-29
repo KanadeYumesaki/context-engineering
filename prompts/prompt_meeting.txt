@@ -1,0 +1,1 @@
+会議メモから decisions[] / actions[{id,what,owner,due}] / risks[] / next_meeting を Strict JSON で出して

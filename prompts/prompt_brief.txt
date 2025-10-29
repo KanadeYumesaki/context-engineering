@@ -1,0 +1,1 @@
+{"objective":"...","success_criteria":["..."],"stakeholders":{"decision":"..."},"constraints":{"time":"..."},"acceptance_criteria":["Given ... When ... Then ..."],"ambiguities":["..."]} ← この形で返して

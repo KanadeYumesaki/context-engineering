@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.org/schemas/ce.preflight.v1.schema.json",
+  "type": "object",
+  "properties": {
+    "what_only": {
+      "type": "boolean"
+    },
+    "acceptance_criteria_count": {
+      "type": "integer"
+    },
+    "forbidden_words": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "glossary_conflicts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "ready": {
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "what_only",
+    "ready"
+  ]
+}

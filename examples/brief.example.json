@@ -1,0 +1,20 @@
+{
+  "objective": "社内向けに新サービスの理解度を上げる",
+  "success_criteria": [
+    "告知到達率70%以上",
+    "FAQアクセス1,000件",
+    "アンケート理解70%"
+  ],
+  "stakeholders": {
+    "decision": "事業責任者",
+    "accountable": "PM"
+  },
+  "constraints": {
+    "time": "2週間",
+    "budget": "上限50万円"
+  },
+  "acceptance_criteria": [
+    "Given 社内ポータル When 記事公開 Then FAQリンクが動作する"
+  ],
+  "ambiguities": []
+}
